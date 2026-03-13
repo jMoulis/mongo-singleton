@@ -1,0 +1,42 @@
+{
+  "name": "@julienmoulis/mongo-singleton",
+  "version": "1.0.0",
+  "description": "A MongoDB connection singleton that survives Next.js hot reloads",
+  "keywords": [
+    "mongodb",
+    "singleton",
+    "nextjs",
+    "connection-pool"
+  ],
+  "license": "MIT",
+  "author": "Julien Moulis <julien.moulis@moulis.me>",
+  "type": "commonjs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "bson": "^6.10.4",
+    "memory-pager": "^1.5.0",
+    "mongodb-connection-string-url": "^3.0.2",
+    "punycode": "^2.3.1",
+    "sparse-bitfield": "^3.0.3",
+    "tr46": "^5.1.1",
+    "undici-types": "^7.18.2",
+    "webidl-conversions": "^7.0.0",
+    "whatwg-url": "^14.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "mongodb": "^6.12.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "mongodb": ">=5.0.0"
+  }
+}
